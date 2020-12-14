@@ -1,3 +1,3 @@
 Welcome to the Pong wiki!
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxIqeK2hzx1I&psig=AOvVaw0UWTgEHqtj0SFVQLM7IsHT&ust=1608022160590000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICd5L-Lze0CFQAAAAAdAAAAABAD)
+![](https://media.wired.com/photos/59fccff22d3f5732c7d5aa15/master/w_2560%2Cc_limit/Pong-TA-B1C1YX.jpg)
